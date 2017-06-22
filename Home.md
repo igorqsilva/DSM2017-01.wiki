@@ -17,9 +17,8 @@ O objetivo do App é que a atividade de realização de chamada feita em sala de
 O projeto possui dois tipos de usuários, para cada um foi criado um design de interação.
 Observações, algumas telas mostradas possuem o mesmo design por terem funções semelhantes ou iguais nos mesmos perfis de usuários, como por exemplo, Login, cadastro, entre outras.
 
-[Design de Interação - Professor](https://docs.google.com/presentation/d/1vGmY6TK2EfNY0bcRfY6Z6aqrgw6xkNRBwpD6mC5lTqw/edit#slide=id.p)
-
-[Design de Interação - Aluno](https://docs.google.com/presentation/d/1-AexlOZd3IyNvZoTsaZotmcLObuwVnXAUSscLqgmCuc/edit#slide=id.p)
+* [Design de Interação - Professor](https://docs.google.com/presentation/d/1vGmY6TK2EfNY0bcRfY6Z6aqrgw6xkNRBwpD6mC5lTqw/edit#slide=id.p)
+* [Design de Interação - Aluno](https://docs.google.com/presentation/d/1-AexlOZd3IyNvZoTsaZotmcLObuwVnXAUSscLqgmCuc/edit#slide=id.p)
 
 ### Arquivos do Projeto
 
