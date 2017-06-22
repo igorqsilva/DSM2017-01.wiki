@@ -28,6 +28,9 @@ Observações, algumas telas mostradas possuem o mesmo design por terem funçõe
 * [Diagramas](https://github.com/igorqsilva/DSM2017-01/blob/master/Diagramas/Class%20Diagram%201.png)
 * [Protótipos](https://github.com/igorqsilva/DSM2017-01/tree/master/Prot%C3%B3tipos)
 
+### Organização do Projeto
+*[Link](https://github.com/igorqsilva/DSM2017-01/projects/1) 
+
 ### Equipe 
 * [Eliezer de Jesus](https://github.com/eliezerdejj)  
 * [Igor Queiroz](https://github.com/igorqsilva)
