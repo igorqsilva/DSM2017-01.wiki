@@ -1,9 +1,9 @@
 ## Bem-vindo a wiki DSM2017-01
-Essa wiki possui as informações do projeto do aplicativo _**_Here I am_**_ da Disciplina de Desenvolvimento de Software Para Dispositivos Móveis
+Essa wiki possui as informações e orientações do projeto do aplicativo _**_Here I am_**_ da Disciplina de Desenvolvimento de Software Para Dispositivos Móveis
 Instituto de Informática - INF
 Universidade Federal de Goiás - UFG
 
-### Descrição detalhada do projeto
+### Descrição do projeto
 O objetivo do App é que a atividade de realização de chamada feita em sala de aula, muitas vezes no papel, ou feita verbalmente pelo professor, possa ser realizada de forma simplificada e rápida, ou seja, por meio de um aplicativo.
 
 *  [Apresentação](https://docs.google.com/presentation/d/1xk70MBOXVAQ6kbUEaTMhTkMzoSpqRdCDJuC0XVa1quQ/edit#slide=id.g1120e21370_0_0)
