@@ -1,4 +1,4 @@
-## Bem-vindo a wiki DSM2017-01
+## Bem-vindo a Wiki DSM2017-01
 Essa wiki possui as informações e orientações do projeto do aplicativo _**_Here I am_**_ da Disciplina de Desenvolvimento de Software Para Dispositivos Móveis
 Instituto de Informática - INF
 Universidade Federal de Goiás - UFG
