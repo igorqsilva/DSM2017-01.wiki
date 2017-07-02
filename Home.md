@@ -11,10 +11,13 @@ O objetivo do App é que a atividade de realização de chamada feita em sala de
 *  [Persona](https://docs.google.com/presentation/d/1xk70MBOXVAQ6kbUEaTMhTkMzoSpqRdCDJuC0XVa1quQ/edit#slide=id.g1120e21370_0_295)
 * [Serviços/integração](https://docs.google.com/presentation/d/1xk70MBOXVAQ6kbUEaTMhTkMzoSpqRdCDJuC0XVa1quQ/edit#slide=id.g1120e21370_1_0) 
 * [Restrições](https://docs.google.com/presentation/d/1xk70MBOXVAQ6kbUEaTMhTkMzoSpqRdCDJuC0XVa1quQ/edit#slide=id.g1120e21370_0_267)
-* [Arquitetura]()
+* [Soluções para Restrições](https://docs.google.com/presentation/d/1xk70MBOXVAQ6kbUEaTMhTkMzoSpqRdCDJuC0XVa1quQ/edit#slide=id.g1120e21370_0_262)
+* Arquitetura:
+   * [Diagrama de Componentes](https://docs.google.com/presentation/d/1xk70MBOXVAQ6kbUEaTMhTkMzoSpqRdCDJuC0XVa1quQ/edit#slide=id.g1120e21370_0_277)
+   * [Integrações externas](https://docs.google.com/presentation/d/1xk70MBOXVAQ6kbUEaTMhTkMzoSpqRdCDJuC0XVa1quQ/edit#slide=id.g1120e21370_0_306)
 
 ### Design de Interação 
-O projeto possui dois tipos de usuários, para cada um foi criado um design de interação.
+O projeto para o aplicativo _**_Here I am_**_, possui dois tipos de usuários. Para cada perfil foi criado um design de interação.
 Observações, algumas telas mostradas possuem o mesmo design por terem funções semelhantes ou iguais nos mesmos perfis de usuários, como por exemplo, Login, cadastro, entre outras.
 
 * [Design de Interação - Professor](https://docs.google.com/presentation/d/1vGmY6TK2EfNY0bcRfY6Z6aqrgw6xkNRBwpD6mC5lTqw/edit#slide=id.p)
