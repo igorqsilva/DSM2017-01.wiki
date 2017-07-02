@@ -18,7 +18,8 @@ O objetivo do App é que a atividade de realização de chamada feita em sala de
 
 ### Design de Interação 
 O projeto para o aplicativo _**_Here I am_**_, possui dois tipos de usuários. Para cada perfil foi criado um design de interação.
-Observações, algumas telas mostradas possuem o mesmo design por terem funções semelhantes ou iguais nos mesmos perfis de usuários, como por exemplo, Login, cadastro, entre outras.
+
+Observações: algumas telas mostradas possuem o mesmo design, pois algumas funcionalidades são iguais nos perfis dos usuários, como por exemplo, Login, cadastro, opções da conta, entre outras.
 
 * [Design de Interação - Professor](https://docs.google.com/presentation/d/1vGmY6TK2EfNY0bcRfY6Z6aqrgw6xkNRBwpD6mC5lTqw/edit#slide=id.p)
 * [Design de Interação - Aluno](https://docs.google.com/presentation/d/1-AexlOZd3IyNvZoTsaZotmcLObuwVnXAUSscLqgmCuc/edit#slide=id.p)
