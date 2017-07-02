@@ -27,8 +27,8 @@ Observações, algumas telas mostradas possuem o mesmo design por terem funçõe
 
 * [Código](https://github.com/igorqsilva/DSM2017-01/tree/master/HereIam)
 * [Pasta no Drive](https://drive.google.com/drive/folders/0B-UBJDgjiTF4YUdiUXJxNGtMb1U?usp=sharing) 
-* [Diagramas](https://github.com/igorqsilva/DSM2017-01/blob/master/Diagramas/Class%20Diagram%201.png)
-* [Protótipos](https://github.com/igorqsilva/DSM2017-01/tree/master/Prot%C3%B3tipos)
+   * [Diagramas](https://github.com/igorqsilva/DSM2017-01/blob/master/Diagramas/Class%20Diagram%201.png)
+   * [Protótipos](https://github.com/igorqsilva/DSM2017-01/tree/master/Prot%C3%B3tipos)
 
 ### Organização do Projeto
 * [Link](https://github.com/igorqsilva/DSM2017-01/projects/1) 
